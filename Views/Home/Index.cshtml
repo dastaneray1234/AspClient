@@ -1,0 +1,9 @@
+﻿@using System.Security.Cryptography
+@model List<ProductDTO>
+
+@foreach (var item in Model)
+{
+      <h1>@item.ProductName</h1>
+        <p>@item.Price</p>
+
+}
